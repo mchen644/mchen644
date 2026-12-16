@@ -1,6 +1,6 @@
 ### Hi, I'm Min Chen 👋
 
-CS Ph.D. student at the **University of Pittsburgh**, advised by Prof. Junyu Liu · Research intern at **Fujitsu Research of America** (AI post-training for quantum circuit compilation)
+CS Ph.D. student at the **University of Pittsburgh**, advised by Prof. Junyu Liu · Research intern at **Fujitsu Research of America**
 
 I work on **AI agents for scientific discovery**, **LLM post-training & evaluation**, and **AI for quantum**.
 
